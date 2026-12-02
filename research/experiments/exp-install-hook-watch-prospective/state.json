@@ -99,7 +99,7 @@
     "@speed-highlight/core": "2.2.3",
     "oxfmt": "0.81.0",
     "html-minifier-terser": "7.2.0",
-    "knip": "6.49.0",
+    "knip": "6.50.0",
     "@azure/abort-controller": "2.2.0",
     "oauth4webapi": "3.8.9",
     "pdf-lib": "1.17.1",
@@ -310,7 +310,7 @@
     "@swc/core-linux-x64-gnu": "1.16.22",
     "standardwebhooks": "1.3.0",
     "interpret": "3.1.1",
-    "fork-ts-checker-webpack-plugin": "9.2.0",
+    "fork-ts-checker-webpack-plugin": "9.2.3",
     "openapi3-ts": "4.6.2",
     "@peculiar/utils": "4.1.1",
     "lru.min": "1.1.5",
@@ -318,7 +318,7 @@
     "@better-auth/mongo-adapter": "1.7.29",
     "ts-morph": "28.0.0",
     "@tanstack/virtual-file-routes": "1.162.0",
-    "wrangler": "4.169.1",
+    "wrangler": "4.170.0",
     "@tanstack/router-plugin": "1.170.0",
     "basic-ftp": "6.2.6",
     "@tanstack/store": "0.11.3",
@@ -361,7 +361,7 @@
     "openapi-types": "12.1.3",
     "@scalar/openapi-types": "0.9.10",
     "ts-essentials": "10.2.1",
-    "sql-escaper": "1.10.1",
+    "sql-escaper": "1.10.2",
     "tsutils": "3.21.0",
     "@react-spring/rafz": "10.1.2",
     "compute-scroll-into-view": "4.0.0",
@@ -384,12 +384,12 @@
     "cosmiconfig-typescript-loader": "6.3.0",
     "node-html-parser": "9.0.7",
     "@react-spring/animated": "10.1.2",
-    "@scalar/types": "0.34.0",
+    "@scalar/types": "0.34.1",
     "polished": "4.3.1",
     "@swc/core-linux-arm64-gnu": "1.16.22",
     "fp-ts": "2.16.11",
     "@graphql-tools/executor": "4.1.10",
-    "heap-js": "3.0.1",
+    "heap-js": "4.0.0",
     "@tanstack/start-plugin-core": "1.173.0",
     "@tanstack/react-start": "1.170.0",
     "chat": "4.45.0",
@@ -5127,6 +5127,62 @@
       "newDependency": false,
       "newInstallScript": false,
       "addedDependencies": []
+    },
+    {
+      "pkg": "knip",
+      "from": "6.49.0",
+      "to": "6.50.0",
+      "seenAt": "2026-12-02T03:31:41.383Z",
+      "newDependency": true,
+      "newInstallScript": false,
+      "addedDependencies": [
+        "globster"
+      ]
+    },
+    {
+      "pkg": "fork-ts-checker-webpack-plugin",
+      "from": "9.2.0",
+      "to": "9.2.3",
+      "seenAt": "2026-12-02T03:31:41.383Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "wrangler",
+      "from": "4.169.1",
+      "to": "4.170.0",
+      "seenAt": "2026-12-02T03:31:41.383Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "sql-escaper",
+      "from": "1.10.1",
+      "to": "1.10.2",
+      "seenAt": "2026-12-02T03:31:41.383Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "@scalar/types",
+      "from": "0.34.0",
+      "to": "0.34.1",
+      "seenAt": "2026-12-02T03:31:41.383Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "heap-js",
+      "from": "3.0.1",
+      "to": "4.0.0",
+      "seenAt": "2026-12-02T03:31:41.383Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
     }
   ],
   "checks": [
@@ -5263,6 +5319,11 @@
     {
       "at": "2026-11-30T19:42:31.349Z",
       "newReleases": 43,
+      "failures": 0
+    },
+    {
+      "at": "2026-12-02T03:31:41.383Z",
+      "newReleases": 6,
       "failures": 0
     }
   ]
