@@ -4,7 +4,7 @@
   "endsAt": "2026-12-02T09:27:30.060Z",
   "packages": {
     "tslib": "2.9.1",
-    "@babel/parser": "8.1.3",
+    "@babel/parser": "8.1.5",
     "es-errors": "1.3.0",
     "typescript": "7.0.2",
     "jsesc": "3.1.0",
@@ -191,7 +191,7 @@
     "babylon": "6.18.0",
     "js2xmlparser": "5.0.0",
     "@appium/schema": "2.0.0",
-    "html-minifier": "5.5.0",
+    "html-minifier": "5.5.1",
     "js-string-escape": "1.0.1",
     "cloudevents": "10.0.0",
     "acorn-node": "2.0.1",
@@ -270,20 +270,20 @@
     "micromark-util-types": "2.0.3",
     "json-schema-typed": "9.0.0",
     "@sindresorhus/is": "8.1.0",
-    "@babel/plugin-syntax-typescript": "8.0.3",
+    "@babel/plugin-syntax-typescript": "8.1.5",
     "@standard-schema/spec": "1.1.0",
     "@octokit/types": "18.0.0",
     "eslint-import-resolver-typescript": "4.4.5",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@jest/core": "30.5.2",
     "ts-interface-checker": "1.0.2",
-    "effect": "4.1.7",
+    "effect": "4.2.0",
     "@adobe/css-tools": "5.0.0",
     "expect-type": "1.4.0",
-    "@babel/preset-typescript": "8.0.7",
+    "@babel/preset-typescript": "8.1.5",
     "ts-algebra": "2.0.0",
     "tinyspy": "4.0.6",
-    "@babel/plugin-transform-typescript": "8.1.4",
+    "@babel/plugin-transform-typescript": "8.1.5",
     "jest-cli": "30.5.2",
     "drizzle-orm": "0.45.4",
     "@swc/core": "1.16.22",
@@ -308,7 +308,7 @@
     "emittery": "2.2.0",
     "ts-node": "10.9.2",
     "@swc/core-linux-x64-gnu": "1.16.22",
-    "standardwebhooks": "1.3.0",
+    "standardwebhooks": "1.4.1",
     "interpret": "3.1.1",
     "fork-ts-checker-webpack-plugin": "9.2.3",
     "openapi3-ts": "4.6.2",
@@ -361,7 +361,7 @@
     "openapi-types": "12.1.3",
     "@scalar/openapi-types": "0.9.10",
     "ts-essentials": "10.2.1",
-    "sql-escaper": "1.10.2",
+    "sql-escaper": "1.10.3",
     "tsutils": "3.21.0",
     "@react-spring/rafz": "10.1.2",
     "compute-scroll-into-view": "4.0.0",
@@ -382,7 +382,7 @@
     "viem": "2.58.8",
     "ts-pattern": "5.9.2",
     "cosmiconfig-typescript-loader": "6.3.0",
-    "node-html-parser": "9.0.7",
+    "node-html-parser": "9.0.10",
     "@react-spring/animated": "10.1.2",
     "@scalar/types": "0.34.1",
     "polished": "4.3.1",
@@ -396,7 +396,7 @@
     "parse-imports-exports": "0.2.4",
     "node-cron": "4.6.0",
     "pinia": "4.1.0",
-    "rolldown-plugin-dts": "0.30.2",
+    "rolldown-plugin-dts": "0.30.4",
     "@react-spring/web": "10.1.2",
     "@hey-api/spec-types": "0.2.0",
     "assert-never": "1.4.0",
@@ -5183,6 +5183,98 @@
       "newDependency": false,
       "newInstallScript": false,
       "addedDependencies": []
+    },
+    {
+      "pkg": "@babel/parser",
+      "from": "8.1.3",
+      "to": "8.1.5",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "html-minifier",
+      "from": "5.5.0",
+      "to": "5.5.1",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "@babel/plugin-syntax-typescript",
+      "from": "8.0.3",
+      "to": "8.1.5",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "effect",
+      "from": "4.1.7",
+      "to": "4.2.0",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "@babel/preset-typescript",
+      "from": "8.0.7",
+      "to": "8.1.5",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "@babel/plugin-transform-typescript",
+      "from": "8.1.4",
+      "to": "8.1.5",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "standardwebhooks",
+      "from": "1.3.0",
+      "to": "1.4.1",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": true,
+      "newInstallScript": false,
+      "addedDependencies": [
+        "@stablelib/ed25519"
+      ]
+    },
+    {
+      "pkg": "sql-escaper",
+      "from": "1.10.2",
+      "to": "1.10.3",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "node-html-parser",
+      "from": "9.0.7",
+      "to": "9.0.10",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
+    },
+    {
+      "pkg": "rolldown-plugin-dts",
+      "from": "0.30.2",
+      "to": "0.30.4",
+      "seenAt": "2026-12-03T08:13:42.122Z",
+      "newDependency": false,
+      "newInstallScript": false,
+      "addedDependencies": []
     }
   ],
   "checks": [
@@ -5325,6 +5417,12 @@
       "at": "2026-12-02T03:31:41.383Z",
       "newReleases": 6,
       "failures": 0
+    },
+    {
+      "at": "2026-12-03T08:13:42.122Z",
+      "newReleases": 10,
+      "failures": 0
     }
-  ]
+  ],
+  "finishedAt": "2026-12-03T08:13:42.122Z"
 }
